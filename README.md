@@ -1,12 +1,32 @@
 # Mutual Fund Analytics 📊
 
-## About This Project
+## About the Project
 
-I'm building this Mutual Fund Analytics project to improve my practical skills in Data Science and Data Analytics.
+Mutual Fund Analytics is a Data Science project that focuses on analysing mutual fund data and understanding the performance of different mutual fund schemes.
 
-The main idea is to explore mutual fund data, understand how different funds perform, analyse their risks and returns, and present useful information through visualisations and an interactive dashboard.
+The main purpose of this project is to compare fund returns, understand risk levels and present useful financial insights through data visualisations and an interactive dashboard.
 
-I'm developing this project step by step, completing one task at a time and documenting my progress along the way.
+## What I Have Done
+
+- Collected and loaded mutual fund datasets.
+- Cleaned the datasets and performed data quality checks.
+- Explored and analysed data using Python, Pandas and NumPy.
+- Analysed 1-year, 3-year and 5-year mutual fund returns.
+- Compared the performance of different mutual fund schemes.
+- Studied risk categories and the relationship between risk and returns.
+- Created visualisations to understand fund performance and risk.
+- Prepared a list of top-performing mutual funds based on returns.
+- Developed an interactive dashboard using Streamlit.
+- Added performance summaries and risk analysis to the dashboard.
+
+## Key Features
+
+- **Fund Performance Analysis:** Compare mutual fund returns over different periods.
+- **Top 10 Mutual Funds:** View funds with the highest 3-year returns.
+- **Risk Analysis:** Understand different fund risk categories.
+- **Risk Category Distribution:** View the distribution of funds across risk levels.
+- **Data Visualisation:** Explore performance and risk through charts.
+- **Interactive Dashboard:** View important information in one place using Streamlit.
 
 ## Tools and Technologies
 
@@ -18,55 +38,44 @@ I'm developing this project step by step, completing one task at a time and docu
 - Streamlit
 - Git and GitHub
 
-## What I'm Working On
-
-- Exploring and understanding mutual fund datasets.
-- Cleaning and preparing raw data.
-- Analysing NAV and mutual fund performance.
-- Comparing fund returns across categories.
-- Understanding risk and return relationships.
-- Studying investor transactions.
-- Building an interactive dashboard to display the findings.
-
 ## Project Structure
 
 ```text
 Mutual-Fund-Analytics/
+│
 ├── dashboard/
+│   └── app.py
+│
 ├── data/
 │   ├── raw/
 │   └── processed/
+│
 ├── notebooks/
+│
 ├── reports/
+│
 ├── sql/
+│
 ├── README.md
 └── requirements.txt
 ```
 
-## My Project Journey
+## How to Run the Dashboard
 
-I'll keep updating this section as I complete each stage of the project.
-
-- [x] Day 1 – Project setup and data collection.
-- [x] Day 2 – Data cleaning and quality checks.
-- [x] Day 3 – Fund performance analysis and visualisations.
-- [ ] Day 4 – Interactive dashboard and project documentation.
-- [ ] Day 5 – Further analysis and dashboard improvements.
-- [ ] Day 6 – Testing, final improvements and project completion.
-
-*The checklist will be updated as I complete each day's work.*
-
-## How to Run the Project
-
-Once the dashboard is ready:
+**1. Install the required libraries**
 
 ```bash
 pip install -r requirements.txt
+```
+
+**2. Start the Streamlit dashboard**
+
+```bash
 streamlit run dashboard/app.py
 ```
 
-## My Goal
+## Project Objective
 
-My goal is to make this project a practical demonstration of my Data Science skills, learn by working with real-world-style financial data, and build something useful for my portfolio.
+Through this project, I am improving my practical knowledge of Python, data analysis, SQL and data visualisation. My aim is to work with real-world financial data and build a useful project that demonstrates my Data Science skills.
 
-Thanks for visiting my project!
+Thanks for checking out my project! 😊
