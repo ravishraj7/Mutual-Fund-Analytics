@@ -1,32 +1,34 @@
-# Mutual Fund Analytics 📊
+# 📊 Mutual Fund Analytics
 
 ## About the Project
 
-Mutual Fund Analytics is a Data Science project that focuses on analysing mutual fund data and understanding the performance of different mutual fund schemes.
+Mutual Fund Analytics is a Data Science project that focuses on analysing mutual fund data and understanding how different funds perform. The project uses real-world-style financial datasets to explore fund returns, compare performance, study risk, and find useful insights.
 
-The main purpose of this project is to compare fund returns, understand risk levels and present useful financial insights through data visualisations and an interactive dashboard.
+The main aim is to make mutual fund information easier to understand through data analysis, visualisations, and an interactive dashboard.
 
 ## What I Have Done
 
-- Collected and loaded mutual fund datasets.
+- Collected and loaded mutual fund datasets for analysis.
 - Cleaned the datasets and performed data quality checks.
-- Explored and analysed data using Python, Pandas and NumPy.
-- Analysed 1-year, 3-year and 5-year mutual fund returns.
+- Explored the data using Python, Pandas, and NumPy.
+- Analysed mutual fund returns over different periods.
 - Compared the performance of different mutual fund schemes.
 - Studied risk categories and the relationship between risk and returns.
-- Created visualisations to understand fund performance and risk.
+- Calculated risk-related metrics such as Sharpe Ratio, Value at Risk (VaR), and Conditional Value at Risk (CVaR).
+- Created charts and visualisations to understand fund performance.
 - Prepared a list of top-performing mutual funds based on returns.
 - Developed an interactive dashboard using Streamlit.
-- Added performance summaries and risk analysis to the dashboard.
+- Added fund recommendations based on selected risk preferences.
+- Included performance summaries and risk analysis in the dashboard.
 
 ## Key Features
 
-- **Fund Performance Analysis:** Compare mutual fund returns over different periods.
-- **Top 10 Mutual Funds:** View funds with the highest 3-year returns.
-- **Risk Analysis:** Understand different fund risk categories.
-- **Risk Category Distribution:** View the distribution of funds across risk levels.
-- **Data Visualisation:** Explore performance and risk through charts.
-- **Interactive Dashboard:** View important information in one place using Streamlit.
+- **Fund Performance Analysis:** Compare mutual funds based on their historical returns.
+- **Risk Analysis:** Understand fund risk using different risk measures.
+- **Fund Recommendations:** Explore fund suggestions based on risk preference.
+- **Data Visualisation:** View important findings through charts and graphs.
+- **Interactive Dashboard:** Explore the analysis through a Streamlit application.
+- **Performance Summary:** Get a quick overview of important fund performance metrics.
 
 ## Tools and Technologies
 
@@ -51,13 +53,23 @@ Mutual-Fund-Analytics/
 │   └── processed/
 │
 ├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_EDA_Analysis.ipynb
+│   └── Advanced_Analytics.ipynb
 │
 ├── reports/
+│   ├── final_report.md
+│   ├── data_quality_summary.md
+│   ├── fund_recommendations.csv
+│   └── visualisation files
 │
 ├── sql/
 │
-├── README.md
-└── requirements.txt
+├── data_cleaning.py
+├── data_ingestion.py
+├── recommender.py
+├── requirements.txt
+└── README.md
 ```
 
 ## How to Run the Dashboard
@@ -74,8 +86,16 @@ pip install -r requirements.txt
 streamlit run dashboard/app.py
 ```
 
+The dashboard will open in your browser. If it does not open automatically, use the local URL shown in the terminal.
+
+## Final Project Documentation
+
+The main project analysis and documentation have been completed. The final report covers the work carried out, analytical methods, important findings, and project results.
+
+📄 [View the Final Project Report](reports/final_report.md)
+
 ## Project Objective
 
-Through this project, I am improving my practical knowledge of Python, data analysis, SQL and data visualisation. My aim is to work with real-world financial data and build a useful project that demonstrates my Data Science skills.
+Through this project, I wanted to improve my practical knowledge of Python, SQL, data analysis, and visualisation by working with mutual fund data. It has also helped me understand how financial data can be analysed and presented in a simple and useful way.
 
 Thanks for checking out my project! 😊
