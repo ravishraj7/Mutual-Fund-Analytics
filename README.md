@@ -1,5 +1,11 @@
 # 📊 Mutual Fund Analytics
 
+## 🚀 Live Dashboard
+
+Explore the deployed Mutual Fund Analytics dashboard here:
+
+[Open Mutual Fund Analytics Dashboard](https://mutual-fund-analytics-tpbfra5i2sfw7sqrggbren.streamlit.app/)
+
 ## About the Project
 
 Mutual Fund Analytics is a Data Science project that focuses on analysing mutual fund data and understanding how different funds perform. The project uses real-world-style financial datasets to explore fund returns, compare performance, study risk, and find useful insights.
