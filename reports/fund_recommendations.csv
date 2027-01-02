@@ -1,0 +1,10 @@
+scheme_name,risk_category,average_sharpe,VaR_95_pct,CVaR_95_pct,risk_appetite
+ICICI Pru Liquid Fund - Regular - Growth,Low,13.558546424833544,0.0222,0.0373,Low
+Kotak Liquid Fund - Regular - Growth,Low,12.47817793509701,0.0285,0.0411,Low
+ABSL Liquid Fund - Regular - Growth,Low,11.995641778368874,0.0269,0.0422,Low
+Mirae Asset Large Cap Fund - Regular - Growth,Moderate,1.890422392876565,1.356,1.7623,Moderate
+SBI Bluechip Fund - Regular Plan - Growth,Moderate,1.7277882432446703,1.2846,1.6397,Moderate
+ICICI Pru Bluechip Fund - Direct - Growth,Moderate,1.5614285819685045,1.3728,1.7494,Moderate
+HDFC Mid-Cap Opportunities Fund - Regular - Growth,High,1.586153811417228,1.9034,2.3456,High
+DSP Midcap Fund - Regular - Growth,High,1.5449974048131228,1.7882,2.2607,High
+Mirae Asset Tax Saver Fund - Regular - Growth,High,1.417242694307652,1.7118,2.1328,High
